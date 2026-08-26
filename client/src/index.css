@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-indigo-500/30 selection:text-white;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* TipTap Prose Custom Stylings */
+.ProseMirror {
+  outline: none;
+  height: 100%;
+}
+.ProseMirror p {
+  @apply text-sm leading-relaxed text-zinc-300 mb-3;
+}
+.ProseMirror h1 {
+  @apply text-2xl font-extrabold text-zinc-100 mb-4 tracking-tight border-b border-zinc-900 pb-2;
+}
+.ProseMirror h2 {
+  @apply text-xl font-bold text-zinc-200 mb-3 tracking-tight mt-6;
+}
+.ProseMirror ul {
+  @apply list-disc pl-5 mb-4 space-y-1.5 text-zinc-300 text-sm;
+}
+.ProseMirror ol {
+  @apply list-decimal pl-5 mb-4 space-y-1.5 text-zinc-300 text-sm;
+}
+.ProseMirror blockquote {
+  @apply pl-4 border-l-4 border-indigo-500 text-zinc-400 italic my-4;
+}
+.ProseMirror strong {
+  @apply font-bold text-zinc-100;
+}
+.ProseMirror em {
+  @apply italic text-zinc-300;
+}
